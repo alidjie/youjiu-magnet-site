@@ -1,0 +1,19 @@
+{
+  "title": "Magnetic Bearings & Flywheels",
+  "slug": "magnetic-bearings-flywheels-magnet-solutions",
+  "industry": "Magnetic Bearings & Flywheels",
+  "painPoint": "Passive magnetic bearings and flywheel rotors depend on sintered NdFeB arrays to levitate shafts at 30,000 to 60,000 rpm, yet the rotor is the hottest and most highly stressed part of the machine. Windage and eddy current losses push magnet temperature beyond 120 degrees C, where N42 and N48 grades lose flux irreversibly, bearing stiffness drifts and rotor whirl is excited. Thin radial rings must survive 300 MPa hoop stress from centrifugal loading and carbon fiber sleeve interference fits, while Halbach segments demand sub 0.05 mm angular accuracy to keep the field smooth. Coating integrity and batch consistency decide whether a flywheel UPS or turbo compressor ever passes vibration acceptance.",
+  "youjiuSolution": "YOUJIU engineers sintered NdFeB rings and segments for magnetic bearing and flywheel rotors, supplying N42SH, 35UH and 30EH grades that hold intrinsic coercivity above 20 kOe at 150 to 180 degrees C rotor temperatures. We machine thin wall rings to plus or minus 0.03 mm with matched bore and outer diameter, magnetize Halbach and multipole patterns in house, and verify flux and angular orientation on every segment before assembly. Epoxy and NiCuNi coatings plus optional sleeve bonding support press fit and carbon wrapped rotors. Send your rotor speed, air gap and load capacity, and our engineers will return a magnetic bearing design review and quotation.",
+  "advantages": [
+    "N42SH, 35UH and 30EH grades holding intrinsic coercivity above 20 kOe at 150 to 180 degrees C.",
+    "Thin wall ring machining to plus or minus 0.03 mm keeps air gaps uniform and rotor whirl suppressed.",
+    "In house Halbach and multipole magnetization with verified segment flux and angular orientation for smooth fields.",
+    "Epoxy and NiCuNi coatings with optional sleeve bonding resist press fit hoop stress and centrifugal load."
+  ],
+  "image": "/images/solution-automation.png",
+  "seoTitle": "NdFeB Magnets for Magnetic Bearings & Flywheels | YOUJIU",
+  "seoDescription": "NdFeB magnets for magnetic bearings and flywheel rotors: N42SH to 30EH grades stable at 150-180 C, thin wall rings to 0.03 mm. Request a YOUJIU quote.",
+  "seoKeywords": "ndfeb magnet for magnetic bearings, neodymium magnet flywheel rotor, ndfeb magnet for turbo compressors, 35uh high temperature magnet, halbach array magnet supplier, thin wall magnet ring, magnetic bearing magnet manufacturer, youjiu magnet",
+  "published": true,
+  "sortOrder": 40
+}
