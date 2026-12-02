@@ -1,0 +1,19 @@
+{
+  "title": "3D Printing & Additive Manufacturing",
+  "slug": "3d-printing-additive-manufacturing-magnet-solutions",
+  "industry": "3D Printing & Additive Manufacturing",
+  "painPoint": "Additive manufacturing drives magnets into operating envelopes where standard grades fail. Extruder and tool-changer steppers need high torque density inside NEMA 14-17 frames, while enclosed-chamber printers running PEEK or ULTEM hold 200-300 degrees C, where N42 and N48 magnets lose coercivity and suffer irreversible flux loss. Powder bed recoaters and galvo scanner motors demand low rotor inertia plus tight angular repeatability, and flexible build plates need uniform, thin-field adhesion without warping. Positioning hysteresis, cogging torque, and demagnetization quietly degrade layer accuracy, scrapping expensive powder and stalling new material qualification.",
+  "youjiuSolution": "YOUJIU engineers NdFeB magnets for additive manufacturing drives: N45SH and 42SH arcs for extruder and tool-changer steppers, 35UH and 33EH segments for 250 degrees C heated chambers, and N52SH micro-magnets for galvo scanner rotors where inertia and angular error matter. Grain boundary diffusion lifts Hcj above 20 kOe with minimal dysprosium, protecting cost and supply continuity, while precision grinding holds plus or minus 0.03mm on arcs and rings. Each lot ships with 100 percent flux and demagnetization curve data. Send your motor and chamber specifications to YOUJIU for a quote within 24 hours.",
+  "advantages": [
+    "35UH and 33EH grades retain flux in 250C enclosed chambers used for PEEK and ULTEM printing.",
+    "N52SH micro-magnets for galvo scanner rotors cut inertia and improve angular repeatability.",
+    "Grain boundary diffusion raises Hcj above 20 kOe while cutting dysprosium content and cost.",
+    "Precision grinding holds plus or minus 0.03mm tolerances on arc segments and ring magnets."
+  ],
+  "image": "/images/solution-automation.png",
+  "seoTitle": "NdFeB Magnets for 3D Printing | YOUJIU Magnet Supplier",
+  "seoDescription": "NdFeB magnets for 3D printing and additive manufacturing: heated-chamber steppers, recoaters, and galvo scanner drives. 35UH to N52SH grades. Get a quote.",
+  "seoKeywords": "ndfeb magnet for 3d printing, neodymium magnet additive manufacturing, heated chamber stepper motor magnet, galvo scanner magnet, n52sh magnet, 35uh high temperature magnet, additive manufacturing magnet supplier, youjiu ndfeb magnets",
+  "published": true,
+  "sortOrder": 41
+}
