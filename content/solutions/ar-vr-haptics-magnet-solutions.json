@@ -1,0 +1,19 @@
+{
+  "title": "AR/VR & Haptics",
+  "slug": "ar-vr-haptics-magnet-solutions",
+  "industry": "AR/VR & Haptics",
+  "painPoint": "AR/VR headsets and haptic controllers pack magnets into spaces measured in millimetres, where every gram affects balance and battery life. Six-degree-of-freedom tracking modules need NdFeB rings and discs with tightly controlled pole transitions, or IMU fusion drifts and controllers jitter. Haptic actuators demand high-flux N45SH and N52 grades that hold force output between 60 and 80 C inside sealed headsets. Thin-wall sintered rings below 1 mm often crack during press-fit assembly, and uneven coating thickness skews the magnetic gap. Engineers also fight stray fields disturbing OLED panels and magnetometers, making grade selection a recurring production bottleneck.",
+  "youjiuSolution": "YOUJIU engineers micro NdFeB components for AR/VR hardware: thin-wall sintered rings from 0.8 mm, multi-pole magnetized discs for 6DoF tracking, and N45SH or N52 arc segments for voice-coil haptics. We hold pole transition accuracy within 0.3 degrees and inner diameter tolerances of 0.02 mm, so magnetic gaps stay repeatable across millions of units. Grain boundary diffusion lifts Hcj above 20 kOe for 80 C headset interiors without excessive heavy rare earth. NiCuNi, epoxy and parylene coatings survive sweat and drop testing, and every lot ships with flux mapping plus demagnetization curves. Send your drawing to receive a quotation within 24 hours.",
+  "advantages": [
+    "Thin-wall sintered rings down to 0.8 mm resist cracking during automated press-fit assembly.",
+    "Multi-pole magnetization held within 0.3 degrees keeps 6DoF controller tracking stable.",
+    "N45SH and N52 grades retain haptic force output from -20 C to 80 C without flux loss.",
+    "NiCuNi plus parylene coating systems pass 500-hour sweat and salt spray testing."
+  ],
+  "image": "/images/solution-electronics.png",
+  "seoTitle": "NdFeB Magnets for AR/VR Headsets & Haptics | YOUJIU",
+  "seoDescription": "NdFeB magnets for AR/VR headsets and haptic controllers: thin-wall rings, multi-pole discs, N45SH and N52 grades. Send your drawing for a YOUJIU quote.",
+  "seoKeywords": "ndfeb magnet for ar vr, neodymium magnet for haptic actuators, thin wall sintered magnet ring, multi pole magnetized disc, n45sh magnet, n52 magnet, vr controller magnet supplier, youjiu magnet",
+  "published": true,
+  "sortOrder": 42
+}
