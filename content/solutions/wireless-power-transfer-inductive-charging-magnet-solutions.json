@@ -1,0 +1,19 @@
+{
+  "title": "Wireless Power Transfer & Inductive Charging",
+  "slug": "wireless-power-transfer-inductive-charging-magnet-solutions",
+  "industry": "Wireless Power Transfer & Inductive Charging",
+  "painPoint": "Wireless charging modules live or die on magnet placement. Phone pads, earbud cases and EV ground assemblies use NdFeB alignment arrays to seat the coil within a millimetre or two, yet those magnets sit beside a switching coil that heats the housing to 60 degrees Celsius and beyond. Reflow soldering and overmoulding push them past 120 degrees Celsius, where a standard N42 grade sheds irreversible flux. Add radial tolerance stack-up, uneven nickel plating and eddy currents in the magnet face, and coupling efficiency quietly drops: slower charging, hotter boards, and field failures that appear only after drop testing.",
+  "youjiuSolution": "YOUJIU manufactures precision NdFeB discs, rings and arc segments for wireless power transfer and inductive charging alignment. We hold plus or minus 0.02 mm on diameter and thickness and magnetize after plating, so thin 6 mm discs deliver repeatable snap force on every pad. Grades run from N42 to N52 and 42SH to 35UH for assemblies seeing 120 to 150 degrees Celsius during reflow or sustained coil heat. NiCuNi, epoxy and Parylene coatings pass 96 to 500 hour salt spray. Send your pad drawing and target holding force for a matched grade quotation within 48 hours.",
+  "advantages": [
+    "Disc, ring and arc magnets machined to plus or minus 0.02 mm for repeatable coil-to-magnet alignment",
+    "42SH through 35UH grades withstand 120 to 150 degrees Celsius reflow and sustained inductive coil heating",
+    "Post-plating magnetization plus NiCuNi, epoxy or Parylene coatings prevent flux loss and corrosion in sealed chargers",
+    "Segmented arrays and high-coercivity grades limit eddy current heating beside high-frequency charging coils"
+  ],
+  "image": "/images/solution-electronics.png",
+  "seoTitle": "NdFeB Alignment Magnets for Wireless Charging | YOUJIU",
+  "seoDescription": "YOUJIU supplies NdFeB alignment magnet arrays for wireless charging pads and EV inductive charging. N42 to 35UH grades, 0.02 mm tolerance. Get a quote.",
+  "seoKeywords": "neodymium magnet for wireless charging, NdFeB inductive charging magnet, wireless power transfer alignment magnet, magnet array for charging pad, 35UH magnet for EV wireless charging, thin disc magnet for Qi charger, neodymium magnet manufacturer China",
+  "published": true,
+  "sortOrder": 44
+}
