@@ -1,0 +1,19 @@
+{
+  "title": "Battery Cell & Pack Manufacturing",
+  "slug": "battery-cell-pack-manufacturing-magnet-solutions",
+  "industry": "Battery Cell & Pack Manufacturing",
+  "painPoint": "Cell and pack lines punish magnets in ways most component suppliers underestimate. Electrode coating depends on magnetic particle brakes to hold foil tension within plus or minus one percent, yet torque drift from eddy-current heating shows up as coating weight variation that scrap audits trace back to the tension roll. Winding and stacking spindles run above 8,000 rpm, where solid rotor magnets generate eddy-current losses and localized heating past 120 degrees Celsius. Dry rooms at minus 40 degrees Celsius dew point, combined with electrolyte vapor, attack standard NiCuNi coatings and release particles that shift flux and contaminate cells. Laser tab welding adds pulsed fields that partly demagnetize ordinary N35 grades in nearby clamping fixtures.",
+  "youjiuSolution": "YOUJIU engineers NdFeB magnets for cell and pack equipment rather than selling catalog parts. For coating tension rolls we build particle and hysteresis brake assemblies around 42SH and 45SH rings thermally stabilized at 120 degrees Celsius, with torque repeatability verified over 10 million cycles. Winding spindle magnets use segmented N45SH arcs that cut eddy-current loss by roughly 30 percent at 8,000 rpm. Dry-room components carry NiCuNi plus epoxy or PTFE coatings, validated by 480-hour salt spray and outgassing testing to keep particle shedding low. Welding fixtures use 35UH and 38EH grades that hold flux after pulsed-field exposure. Send your line specifications and cycle targets for a quote within 24 hours.",
+  "advantages": [
+    "Segmented N45SH arcs cut eddy-current loss roughly 30 percent in high-speed winding and stacking spindles.",
+    "Dry-room coatings pass 480-hour salt spray and low-outgassing testing for particle-sensitive cell assembly areas.",
+    "42SH and 45SH brake rings hold torque repeatability across 10 million electrode coating tension cycles.",
+    "35UH and 38EH grades retain flux after pulsed laser welding fields, protecting fixture alignment accuracy."
+  ],
+  "image": "/images/solution-automation.png",
+  "seoTitle": "NdFeB Magnets for Battery Cell Manufacturing | YOUJIU",
+  "seoDescription": "NdFeB magnets for battery cell and pack lines: tension brake rings, winding spindle arcs and welding fixtures. N45SH, 42SH, 35UH grades. Request a quote.",
+  "seoKeywords": "ndfeb magnet for battery manufacturing, neodymium magnet cell production, magnetic particle brake electrode coating, winding spindle magnet, dry room magnet coating, n45sh magnet, battery pack assembly magnet, youjiu magnet",
+  "published": true,
+  "sortOrder": 46
+}
