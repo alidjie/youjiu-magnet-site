@@ -1,0 +1,19 @@
+{
+  "title": "Electrical Switchgear & Circuit Breakers",
+  "slug": "electrical-switchgear-circuit-breakers-magnet-solutions",
+  "industry": "Electrical Switchgear & Circuit Breakers",
+  "painPoint": "Molded case breakers, contactors and arc chutes rely on small NdFeB magnets for magnetic blowout, trip actuation and contactor drive, yet the duty cycle is brutal. A short-circuit event dumps fault current through a blowout coil and drives the magnet into a partially demagnetized state within milliseconds, so an N35 or N42 grade chosen on room-temperature data can lose coercivity permanently after only a few interruptions. Space inside a 63 A frame allows a magnet of a few grams, forcing high BHmax grades with tight geometry. Plating must survive humid, dusty panel environments at 85 degrees C, while IEC 60947 and ATEX audits demand a traceable demagnetization curve for every lot.",
+  "youjiuSolution": "YOUJIU supplies precision NdFeB magnets for MCCB trip units, arc blowout stacks and contactor drives, from N45 to N52 plus 42SH, 35UH and 30EH where the breaker must hold its rating at 120 degrees C ambient. Grain boundary diffusion lifts Hcj above 25 kOe so magnets survive repeated short-circuit interruption without flux loss. We grind to plus or minus 0.02 mm on parts weighing under 5 grams, apply NiCuNi or epoxy coatings tested to 240 hour salt spray, and ship each lot with a measured demagnetization curve and BH tracing for IEC 60947 audits. Send your drawings for a quotation within 48 hours.",
+  "advantages": [
+    "N52 to 30EH grades hold trip accuracy at ambient temperatures up to 120 degrees C.",
+    "Grain boundary diffusion raises Hcj above 25 kOe against short-circuit demagnetizing fields.",
+    "Precision grinding to plus or minus 0.02 mm suits magnets weighing under 5 grams.",
+    "Every lot ships with measured demagnetization curves and BH tracing for IEC 60947 audits."
+  ],
+  "image": "/images/solution-automation.png",
+  "seoTitle": "NdFeB Magnets for Switchgear & Circuit Breakers | YOUJIU",
+  "seoDescription": "NdFeB magnets for MCCB trip units, arc blowout stacks and contactors: N52 to 30EH grades, 0.02 mm tolerance, IEC 60947 traceability. Get a YOUJIU quote.",
+  "seoKeywords": "ndfeb magnet for circuit breakers, neodymium magnet for switchgear, mccb trip magnet, arc blowout magnet, contactor magnet supplier, 42sh magnet, 30eh magnet, youjiu magnet",
+  "published": true,
+  "sortOrder": 49
+}
