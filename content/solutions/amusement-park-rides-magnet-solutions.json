@@ -1,0 +1,19 @@
+{
+  "title": "Amusement & Theme Park Rides",
+  "slug": "amusement-park-rides-magnet-solutions",
+  "industry": "Amusement & Theme Park Rides",
+  "painPoint": "Launch coasters and drop towers depend on NdFeB magnets for linear synchronous motor propulsion, eddy-current braking and fail-safe restraint locks. Ride duty cycles are brutal: thousands of launches per season with peak accelerations above 1.5 g, repeated thermal cycling from 20 to 80 degrees C, and continuous vibration that loosens segmented arrays. Standard N42 grades lose coercivity once brake fins heat soak during emergency stops, while uncoated magnets corrode quickly in humid outdoor and salt-laden coastal parks. Rider safety also hinges on air-gap flux staying consistent within 0.1 mm across millions of cycles, yet few suppliers provide the PPAP-level traceability ride OEMs and ASTM F2291 auditors demand.",
+  "youjiuSolution": "YOUJIU supplies NdFeB magnets engineered for amusement and theme park rides, including N45SH and 38UH grades for launch stators plus 42SH segments for eddy-current brake assemblies rated to 150 degrees C. Our grain boundary diffusion process raises Hcj above 25 kOe, so brake magnets retain flux after repeated emergency stops without heavy rare earth excess. NiCuNi with epoxy topcoat passes 500 hours of neutral salt spray for coastal installations. Tolerances of plus or minus 0.02 mm and 100 percent flux mapping keep air gaps stable over millions of cycles. Send your ride specification and duty cycle to YOUJIU for a quotation within 24 hours.",
+  "advantages": [
+    "N45SH and 38UH grades sustain launch torque at 150 degrees C without irreversible flux loss.",
+    "Grain boundary diffusion delivers intrinsic coercivity above 25 kOe for repeated emergency braking cycles.",
+    "NiCuNi plus epoxy coatings survive 500 hours of neutral salt spray in coastal outdoor rides.",
+    "Tolerances of plus or minus 0.02 mm and full flux mapping hold air gaps across millions of cycles."
+  ],
+  "image": "/images/solution-automation.png",
+  "seoTitle": "NdFeB Magnet for Amusement & Theme Park Rides | YOUJIU",
+  "seoDescription": "NdFeB magnets for amusement and theme park rides: N45SH, 38UH, 42SH grades, 150 C stability and salt-spray coatings. Request a ride magnet quote from YOUJIU.",
+  "seoKeywords": "neodymium magnet for amusement rides, ndfeb magnet roller coaster, linear synchronous motor magnet, eddy current brake magnet, theme park ride magnet supplier, 45sh magnet, 38uh magnet, youjiu magnet",
+  "published": true,
+  "sortOrder": 50
+}
